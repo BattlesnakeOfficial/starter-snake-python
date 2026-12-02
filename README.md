@@ -42,15 +42,19 @@ Open [localhost:8000](http://localhost:8000) in your browser and you should see
 
 ## Play a Game Locally
 
-Install the [Battlesnake CLI](https://github.com/BattlesnakeOfficial/rules/tree/main/cli)
-* You can [download compiled binaries here](https://github.com/BattlesnakeOfficial/rules/releases)
-* or [install as a go package](https://github.com/BattlesnakeOfficial/rules/tree/main/cli#installation) (requires Go 1.18 or higher)
+Install the [Battlesnake CLI](https://github.com/BattlesnakeOfficial/arena/tree/main/cli)
+* You can [download compiled binaries here](https://github.com/BattlesnakeOfficial/arena/releases)
+* or [install with cargo](https://github.com/BattlesnakeOfficial/arena/tree/main/cli#install--cargo) (requires a Rust toolchain)
+
+It runs the `standard`, `solo`, `royale`, `constrictor` and `snail_mode` game types on 7x7, 11x11 and 19x19 boards with 1 to 8 snakes; for wrapped rulesets, other maps, other board sizes or more than 8 snakes, use the [Battlesnake Rules CLI](https://github.com/BattlesnakeOfficial/rules/tree/main/cli).
 
 Command to run a local game
 
 ```sh
 battlesnake play -W 11 -H 11 --name 'Python Starter Project' --url http://localhost:8000 -g solo --browser
 ```
+
+The first time you run a game with `--browser`, Chromium-based browsers will ask for permission: `board.battlesnake.com wants to: Access other apps and services on this device`. Choose **Allow** and the board will play your game.
 
 ## Next Steps
 
