@@ -46,8 +46,6 @@ Install the [Battlesnake CLI](https://github.com/BattlesnakeOfficial/arena/tree/
 * You can [download compiled binaries here](https://github.com/BattlesnakeOfficial/arena/releases)
 * or [install with cargo](https://github.com/BattlesnakeOfficial/arena/tree/main/cli#install--cargo) (requires a Rust toolchain)
 
-It runs the `standard`, `solo`, `royale`, `constrictor` and `snail_mode` game types on 7x7, 11x11 and 19x19 boards with 1 to 8 snakes; for wrapped rulesets, other maps, other board sizes or more than 8 snakes, use the [Battlesnake Rules CLI](https://github.com/BattlesnakeOfficial/rules/tree/main/cli).
-
 Command to run a local game
 
 ```sh
